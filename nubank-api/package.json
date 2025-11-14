@@ -1,0 +1,16 @@
+{
+  "name": "nubank-api",
+  "version": "1.0.0",
+  "description": "Autenticação muralha da China",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
